@@ -1,4 +1,4 @@
-Welcome to the project3 wiki!
+Many updates went into the Deliverables Wiki
 
 Meeting #1, 
 Description:Booking 30 minutes please.
