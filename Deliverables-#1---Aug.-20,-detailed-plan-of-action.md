@@ -15,7 +15,7 @@ Why This App is Valuable for Kids
 * 	Connecting with other talent.
 
 ***A set of DETAILED screen-by-screen design layouts with annotations describing all UI/UX components and all data relevant to the screen.**
-Go Ruohan!!
+* Done in Frame box - Go Ruohan!!
 
 ***A breakdown of roles by group member.**
 WHO Wants to be PM!?! I don't care if someone else does. They can do whatever, or share whenever.
